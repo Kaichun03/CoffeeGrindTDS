@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>Material Design for Bootstrap</title>
+    <!-- MDB icon -->
+    <link rel="icon" href="img/mdb-favicon.ico" type="image/x-icon" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <!-- Google Fonts Roboto -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+    />
+    <!-- MDB ESSENTIAL -->
+    <link rel="stylesheet" href="css/mdb.min.css" />
+    <!-- MDB PLUGINS -->
+    <link rel="stylesheet" href="plugins/css/all.min.css" />
+    <!-- Custom styles -->
+    <style>
+
+       /* Color of the links BEFORE scroll */
+        .navbar-scroll .nav-link,
+        .navbar-scroll .navbar-toggler-icon,
+        .navbar-scroll .navbar-brand {
+        color: #fff;
+        }
+
+        /* Color of the links AFTER scroll */
+        .navbar-scrolled .nav-link,
+        .navbar-scrolled .navbar-toggler-icon,
+        .navbar-scrolled .navbar-brand {
+        color: #fff;
+        }
+
+        /* Color of the navbar AFTER scroll */
+        .navbar-scroll,
+        .navbar-scrolled {
+        background-color: #cbbcb1;
+        }
+
+        .mask-custom {
+        backdrop-filter: blur(5px);
+        background-color: rgba(255, 255, 255, .15);
+        }
+
+        .navbar-brand {
+        font-size: 1.75rem;
+        letter-spacing: 3px;
+        }
+
+    </style>
+  </head>
+
+  <body>
+
+
+
+
+
+
+   <!-- navbar -->
+
+    <header>
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top mask-custom shadow-0">
+            <div class="container">
+                <a class="navbar-brand" href="#!"><span style="color: #5e9693;">咖啡篩網系統</span><span
+                        style="color: #e45300;"> 於研磨粒徑控制與風味穩定性之應用研究</span></a>
+                <button class="navbar-toggler" type="button" data-mdb-collapse-init
+                    data-mdb-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <!-- <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#!">Offer</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#!">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#!">Portfolio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#!">Reference</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#!">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#!">Team</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#!">Contact</a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav d-flex flex-row">
+                        <li class="nav-item me-3 me-lg-0">
+                            <a class="nav-link" href="#!">
+                                <i class="fas fa-shopping-cart"></i>
+                            </a>
+                        </li>
+                        <li class="nav-item me-3 me-lg-0">
+                            <a class="nav-link" href="#!">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </li>
+                        <li class="nav-item me-3 me-lg-0">
+                            <a class="nav-link" href="#!">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div> -->
+            </div>
+        </nav>
+        <!-- Navbar -->
+
+        <!--Section: Design Block-->
+        <section>
+            <!-- Intro -->
+            <div id="intro" class="bg-image vh-100" style="
+                background-image: url('./img/title.jpg');
+              ">
+                <div class="mask" style="background-color: rgba(250, 182, 162, 0.15);"></div>
+            </div>
+            <!-- Intro -->
+        </section>
+        <!--Section: Design Block-->
+    </header>
+
+   <!-- navbar -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- blog -->
+    <!--Section: Design Block-->
+    <section class="mb-8">
+        <style>
+            .cascading-left {
+                margin-left: -50px;
+            }
+
+            @media (max-width: 991.98px) {
+                .cascading-left {
+                    margin-left: 0;
+                }
+            }
+
+            .custom-height {
+                height: 500px;
+            }
+
+            @media (max-width: 500px) {
+                .custom-height {
+                    height: 650px;
+                }
+            }
+
+            .custom-mt {
+                margin-top: -240px;
+            }
+
+            @media (max-width: 500px) {
+                .custom-mt {
+                    margin-top: -420px;
+                }
+            }
+        </style>
+        <div class="custom-height" style="background-color: #efeff2;">
+            <div class="container py-5">
+                <div class="row my-4">
+                    <div class="col-12">
+                        <p class="display-4 fw-bold ls-tight" style="color: #e45300;">研究動機</p>
+                        <h4 class="mb-0" style="color: #998b89;">Research Motivation</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container custom-mt">
+            <div class="row g-0 align-items-center">
+                <div class="col-lg-7 mb-4 mb-lg-0">
+                    <img src="./img/01.jpg" class="w-100 rounded-6" alt="Italian city" />
+                </div>
+                <div class="col-lg-5">
+                    <div class="card cascading-left rounded-6 shadow-5">
+                        <div class="card-body px-4 p-4 p-md-5 p-lg-4 p-xl-5">
+                            <h3 class="mb-4 h4">粒徑控制對提升咖啡萃取風味穩定之影響</h3>
+                            <p class=" mb-4 h5 lh-base" style="text-align: justify;">
+                                近年精品咖啡興起，消費者對風味穩定性要求提高。本研究以粒徑控制為核心，透過篩網分級與智慧手沖咖啡機精準控制沖煮條件，探討不同研磨粒徑分布對萃取濃度與風味穩定性的影響，旨在提供居家及產業應用的改善方向。
+                            </span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Section: Design Block-->
+<!-- blog -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 研究目的 -->
+
+    <!-- Container for demo purpose only -->
+    <div class="container pt-5">
+
+        <!-- Section: Design Block -->
+        <section class="mb-8">
+            <style>
+                .rounded-t-2-5 {
+                    border-top-left-radius: 0.75rem;
+                    border-top-right-radius: 0.75rem;
+                }
+
+                @media (min-width: 992px) {
+                    .rounded-tr-lg-0 {
+                        border-top-right-radius: 0;
+                    }
+
+                    .rounded-bl-lg-2-5 {
+                        border-bottom-left-radius: 0.75rem;
+                    }
+                }
+            </style>
+            <div class="card rounded-6 shadow-3-soft" style="background-color: #fff9f2">
+                <div class="row g-0 d-flex align-items-center">
+                    <div class="col-lg-6 col-xl-5">
+                        <img src="./img/02.jpg" alt="Author"
+                            class="w-100 rounded-t-2-5 rounded-tr-lg-0 rounded-bl-lg-2-5" />
+                    </div>
+                    <div class="col-lg-6 col-xl-7">
+                        <div class="card-body py-4 py-md-5 py-lg-4 py-xl-5 px-md-5">
+                            <p class="display-4 fw-bold ls-tight" style="color: #e45300;">研究目的</p>
+                            <h4 class="mb-5" style="color: #998b89;">Research Objectives</h4>
+                            <p class="mb-4 h4">1、驗證粒徑控制對萃取一致性的影響</p>
+                            <p class="mb-4 h4">2、建立粒徑與TDS濃度的數據關聯</p>
+                            <p class="mb-4 h4">3、提供居家沖煮咖啡科學化參考依據</p>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Section: Design Block -->
+
+    </div>
+    <!-- Container for demo purpose only -->
+
+
+<!-- 研究目的 -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- blog -->
+
+    <!-- Container for demo purpose -->
+    <div class="container my-5">
+
+        <!--Section: Design Block-->
+        <section class="mb-10">
+
+            <div class="d-flex justify-content-start h2">
+                <p class="display-4 fw-bold ls-tight" style="color: #e45300;">名詞定義</p>
+            </div>
+            <div class="d-flex justify-content-start h2 mb-5">
+                <h4 class="mb-0" style="color: #998b89;">Definition of Terms</h4>
+            </div>
+            <div class="row gx-lg-5">
+                <div class="col-lg-8">
+                    <div class="mb-5">
+                        <div class="bg-image hover-overlay hover-zoom rounded-6 mb-4" data-mdb-ripple-init
+                            data-mdb-ripple-color="light">
+                            <img class="w-100" src="./img/03.jpg"
+                                style="max-height: 475px; object-fit: cover;" alt="Image placeholder">
+                            <a href="#!">
+                                <div class="mask" style="background-color: rgba(255,255,255,0.1);"></div>
+                            </a>
+                        </div>
+                        <h6 class="text-muted text-uppercase small pb-1"><a href="#!" class="text-reset">Golden Cup Brewing Standard</a></h6>
+                        <h4 class="fw-bold mb-3"><a href="#!" class="text-reset">金杯理論</a></h4>
+                        <p class="text-truncate h5 lh-base"
+                            style="display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; white-space: normal">
+                        金杯理論由1960年代美國精品咖啡協會提出，透過標準化沖煮參數量化咖啡師經驗，控制萃取比例、水量、研磨粗細、沖煮時間與溫度，確保咖啡風味穩定一致。此理論可作為咖啡店或居家沖煮的參考，幫助消費者複製專業咖啡味道並分析咖啡平衡、酸苦差異。
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="mb-5">
+                        <div class="bg-image hover-overlay hover-zoom rounded-5 mb-4" data-mdb-ripple-init
+                            data-mdb-ripple-color="light">
+                            <img class="w-100" src="./img/tds.jpg"
+                                style="height: 227px; object-fit: cover;" alt="Image placeholder">
+                            <a href="#!">
+                                <div class="mask" style="background-color: rgba(255,255,255,0.1);"></div>
+                            </a>
+                        </div>
+                        <h6 class="text-muted text-uppercase small pb-1"><a href="#!" class="text-reset">Total Dissolved Solids</a>
+                        </h6>
+                        <h5 class="fw-bold mb-3"><a href="#!" class="text-reset">全溶解固體</a></h5>
+                        <p style="text-align: justify;">TDS 指液體中所有溶解固體的總量，在咖啡中代表咖啡因、酸類、糖分及油脂等水溶性物質。TDS 不僅決定濃度，還影響風味與口感，可反映萃取效率及沖煮均勻性。本研究透過測量 TDS 分析不同研磨粒度與萃取條件對咖啡風味的影響。</p>
+                    </div>
+                    <div>
+                        <div class="bg-image hover-overlay hover-zoom rounded-5 mb-4" data-mdb-ripple-init
+                            data-mdb-ripple-color="light">
+                            <img class="w-100" src="img/coffee.jpg"
+                                style="height: 227px; object-fit: cover;" alt="Image placeholder">
+                            <a href="#!">
+                                <div class="mask" style="background-color: rgba(255,255,255,0.1);"></div>
+                            </a>
+                        </div>
+                        <h6 class="text-muted text-uppercase small pb-1"><a href="#!" class="text-reset">Coffee Grind Size</a></h6>
+                        <h5 class="fw-bold mb-3"><a href="#!" class="text-reset" style="text-align: justify;">咖啡粉粒徑</a></h5>
+                        <p>咖啡粉粒徑指研磨後咖啡顆粒的大小，為影響萃取效率與風味表現的重要因素。粒徑越細，表面積增大，萃取速度加快，易造成過度萃取與苦味；粒徑過粗則可能萃取不足，導致酸味或風味薄弱。均勻且受控的粒徑分布有助於提升萃取穩定性與咖啡風味一致性，本研究藉由篩網分級控制粒徑，探討其對濃度與風味的影響。</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <!--Section: Design Block-->
+
+    </div>
+    <!-- Container for demo purpose -->
+
+    <!-- blog -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 影片 -->
+    <!-- Container for demo purpose -->
+    <div class="container my-5 py-5">
+        <div class="d-flex justify-content-center h2"><p class="display-4 fw-bold ls-tight" style="color: #e45300;">實驗過程</p></div>
+        <div class="d-flex justify-content-center h2 mb-5"><h4 class="mb-0" style="color: #998b89;">Experimental Procedure</h4></div>
+
+        <!--Section: Design Block-->
+        <section>
+
+            <div class="lightbox" data-mdb-lightbox-init>
+                <div class="row">
+                    <div class="col-lg-4 mb-4">
+                        <img src="img/a00.jpg"
+                            data-mdb-img="img/a00.jpg"
+                            alt="使用磨豆機進行研磨" class="w-100 shadow-1-strong rounded" />
+                    </div>
+                    <div class="col-lg-4 mb-4">
+                        <img src="img/a01.jpg"
+                            data-mdb-img="img/a01.jpg"
+                            alt="使用顯微鏡觀察咖啡粒徑分佈" class="w-100 shadow-1-strong rounded" />
+                    </div>
+                    <div class="col-lg-4 mb-4">
+                        <img src="img/a02.jpg"
+                            data-mdb-img="img/a02.jpg"
+                            alt="使用篩網系統控制咖啡粒徑範圍" class="w-100 shadow-1-strong rounded" />
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 mb-4">
+                        <img src="img/a04.jpg"
+                            data-mdb-img="img/a04.jpg"
+                            alt="使用手沖壺沖制咖啡" class="w-100 shadow-1-strong rounded" />
+                    </div>
+                    <div class="col-lg-4 mb-4">
+                        <img src="img/a03.jpg"
+                            data-mdb-img="img/a03.jpg"
+                            alt="使用TDS測試咖啡濃度" class="w-100 shadow-1-strong rounded" />
+                    </div>
+                    <div class="col-lg-4">
+                        <img src="img/a06.jpg"
+                            data-mdb-img="img/a06.jpg"
+                            alt="使用智能咖啡機增加手沖穩定性" class="w-100 shadow-1-strong rounded" />
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <!--Section: Design Block-->
+
+    </div>
+    <!-- Container for demo purpose -->
+<!-- 影片 -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 結論&建議 -->
+    <!-- Container for demo purpose -->
+    <div class="container my-5">
+
+        <!--Section: Design Block-->
+        <section>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-9 col-xl-7">
+                    <div class="container my-5 py-5">
+                        <div class="d-flex justify-content-center h2">
+                            <p class="display-4 fw-bold ls-tight" style="color: #e45300;">研究結論</p>
+                        </div>
+                        <div class="d-flex justify-content-center h2">
+                            <h4 class="mb-0" style="color: #998b89;">Research Conclusions</h4>
+                        </div>
+                </div>
+            </div>
+            <div class="row mb-5">
+                <div class="col-12">
+                    <img class="w-100 rounded-5" src="https://mdbootstrap.com/img/new/blog/9.jpeg"
+                        style="height: 400px; object-fit: cover" alt="Image placeholder" />
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-11 col-xl-8">
+                    <p class="h3 mb-3">研究結論</p>
+
+                    <p class="lead fw-normal mb-4" style="text-align: justify;">
+                        本研究透過對咖啡粉細度的探討，發現咖啡粉的粗細對 TDS 有明顯影響。咖啡粉的細度會改變水流與粉末的接觸面積，進而影響萃取濃度。實驗結果顯示，過細的咖啡粉容易造成過度萃取，使 TDS
+                        過高，咖啡風味濃烈但偏苦澀。相反地，過粗的咖啡粉則可能導致萃取不足，TDS 過低，風味偏淡。由此可知，透過精準控制咖啡粉的細度，可以達到理想的 TDS 範圍，進而製作出口感平衡、風味豐富的咖啡
+                    </p>
+                    <p class="lead fw-normal mb-5" style="text-align: justify;">
+                        然而，咖啡風味的喜好因人而異。早在1952年，美國國家咖啡協會（SCAA）提出了金杯理論（Golden Cup Brewing Standard），利用 TDS
+                        濃度與萃取率繪製管制圖，描繪當時美國人對咖啡喜好的範圍（即金杯範圍）。依據本研究持續進行的實驗，未來我們也有可能建立屬於自己偏好的「金杯範圍」。
+                    </p>
+
+                    <img class="w-100 rounded-5 mb-5"
+                        src="https://images.unsplash.com/photo-1513128034602-7814ccaddd4e?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=735&q=80"
+                        style="height: 400px; object-fit: cover" alt="Image placeholder" />
+                    <p class="h3 mb-3">參考文獻</p>
+
+                    <p class="mb-4" style="text-align: justify;">
+                        張家祺、陳嘉駿、黃國勝、洪嘉志（2020）。咖啡沖煮參數對萃取濃度與風味的影響研究。食品科學期刊,47(5),123-132。
+                    </p>
+                    <p class="mb-4" style="text-align: justify;">
+                        陳俊霖、林家瑋、張仁慈（2019）。不同沖煮方式對咖啡TDS及風味的影響。飲料科學期刊,36(3),45-56。
+                    </p>
+                    <p class="mb-4" style="text-align: justify;">
+                        林蔓禎（著）、楊志雄（攝影）（2016）。咖啡沖煮大全：咖啡職人的零失敗手沖祕笈＝Coffee。四塊玉文創出版：三友總代理。
+                    </p>
+                    <p class="mb-4" style="text-align: justify;">
+                        咖啡探險（2022 年 5 月 28 日）。買磨豆機前必須要注意的事 | 一般人常常忽略的『粒徑分佈』（部落格文章）。https://reurl.cc/OR7aZR
+                    </p>
+                    <p class="mb-4" style="text-align: justify;">
+                        暖窩咖啡（2025年2月26日）。什麼是SCA金杯理論？讓你快速理解。（部落格文章）。https://reurl.cc/k8Nj5x
+                    </p>
+                    <p class="mb-4" style="text-align: justify;">
+                        步昂咖啡（20221年 5 月 28 日）。【咖啡知識】從金杯理論看看如何沖出好喝咖啡。（部落格文章）。https://reurl.cc/jmMjRq
+                    </p>
+
+
+                </div>
+            </div>
+
+        </section>
+        <!--Section: Design Block-->
+
+    </div>
+    <!-- Container for demo purpose -->
+<!-- 結論&建議 -->
+
+
+
+
+
+
+
+
+
+
+
+
+                        <!-- 成員 -->
+                        <!-- Container for demo purpose -->
+                        <div class="container my-5 py-5 shadow-5">
+
+                            <!--Section: Design Block-->
+                            <section class="text-center">
+
+                                <!-- <h3 class="mb-5">小組成員</h3> -->
+                                <div class="d-flex justify-content-center h2">
+                                    <p class="display-6 fw-bold ls-tight" style="color: #e45300;">小組成員</p>
+                                </div>
+                                <div class="d-flex justify-content-center h2 mb-5">
+                                    <h4 class="mb-0" style="color: #998b89;">Team Members</h4>
+                                </div>
+
+
+
+                                <div class="row">
+                                    <div class="col-md-4 mb-md-0 mb-4">
+                                        <img class="rounded-circle shadow-1-strong mb-4"
+                                            src="img/member_01.jpg" alt="avatar" style="width: 150px;" />
+                                        <h5 class="mb-3">侯芊妘</h5>
+                                    </div>
+                                    <div class="col-md-4 mb-md-0 mb-4">
+                                        <img class="rounded-circle shadow-1-strong mb-4"
+                                            src="img/member_02.jpg" alt="avatar"
+                                            style="width: 150px;" />
+                                        <h5 class="mb-3">張驊軒</h5>
+                                    </div>
+                                    <div class="col-md-4 mb-0">
+                                        <img class="rounded-circle shadow-1-strong mb-4"
+                                            src="img/member_03.jpg" alt="avatar" style="width: 150px;" />
+                                        <h5 class="mb-3">林澤楷</h5>
+                                    </div>
+                                </div>
+
+                            </section>
+                            <!--Section: Design Block-->
+
+                        </div>
+                        <!-- Container for demo purpose -->
+                        <!-- 成員 -->
+
+
+
+
+
+
+                        <div class="text-center pt-3">
+                            <h3 style="color: #e45300;">Like this project? Share it with a friend!</h3>
+                            <div class="my-4">
+                                <a href="#!" class="link-dark"><i class="fab fa-lg fa-facebook-f me-4"></i></a>
+                                <a href="#!" class="link-dark"><i class="fab fa-instagram fa-lg me-4"></i></a>
+                            </div>
+                        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  </body>
+
+  <!-- MDB ESSENTIAL -->
+  <script type="text/javascript" src="js/mdb.umd.min.js"></script>
+  <!-- MDB PLUGINS -->
+  <script type="text/javascript" src="plugins/js/all.min.js"></script>
+  <!-- Custom scripts -->
+  <script type="text/javascript"></script>
+</html>
